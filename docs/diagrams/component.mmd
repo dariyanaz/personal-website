@@ -1,0 +1,24 @@
+flowchart LR
+    subgraph Pages["HTML pages (semantic, static)"]
+        P1[index.html]
+        P2[education.html]
+        P3[activities.html]
+        P4[projects.html]
+        P5[contact.html]
+        P6[404.html]
+    end
+    subgraph Assets
+        CSS[assets/css/style.css<br/>layout, responsive, animations]
+        I18N[assets/js/i18n.js<br/>kk / ru / en dictionary]
+        MAIN[assets/js/main.js<br/>language switch, menu, reveal]
+        FAV[assets/favicon.svg]
+    end
+    HT[.htaccess<br/>HTTPS redirect, UTF-8, 404]
+    LS[(Browser localStorage<br/>site-lang)]
+
+    Pages --> CSS
+    Pages --> I18N
+    Pages --> MAIN
+    MAIN -- reads --> I18N
+    MAIN -- saves choice --> LS
+    HT -. serves .-> Pages

@@ -1,0 +1,25 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant H as InfinityFree (HTTPS)
+    participant JS as main.js
+    participant D as i18n.js (dictionary)
+    participant LS as localStorage
+
+    V->>B: Open https://<subdomain>/index.html
+    B->>H: GET index.html, style.css, i18n.js, main.js
+    H-->>B: Static files (UTF-8)
+    B->>JS: Run after HTML is parsed (defer)
+    JS->>JS: detectLang(): ?lang= -> saved -> browser -> kk
+    JS->>LS: getItem("site-lang")
+    LS-->>JS: "ru" / null
+    JS->>D: Read strings for chosen language
+    JS->>B: Replace [data-i18n] text, meta, html lang, link ?lang=
+    V->>B: Click "ENG"
+    B->>JS: click event
+    JS->>D: Read English strings
+    JS->>B: Update text, aria-pressed, URL ?lang=en
+    JS->>LS: setItem("site-lang","en")
+    V->>B: Click "Education" link
+    B->>H: GET education.html?lang=en
+    H-->>B: education.html (shown in English)
