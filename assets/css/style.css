@@ -102,7 +102,7 @@ a:hover { color: var(--plum-dark); }
 .site-footer { background: var(--surface); border-top: 1px solid var(--line); }
 .beads { height: 10px; background: radial-gradient(circle, var(--rose) 0 4px, transparent 5px) 0 0 / 20px 10px,
   radial-gradient(circle, var(--teal) 0 4px, transparent 5px) 10px 0 / 20px 10px; opacity: .8; }
-.footer-row { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: 1.25rem; font-size: .95rem; color: var(--muted); }
+.footer-row { display: flex; justify-content: flex-end; gap: 1rem; flex-wrap: wrap; padding-block: 1.25rem; font-size: .95rem; color: var(--muted); }
 .footer-row p { margin: 0; }
 
 /* ===== Reveal animation (only when JS is active) ===== */
