@@ -122,7 +122,8 @@ a:hover { color: var(--plum-dark); }
   .cards, .cards-2 { grid-template-columns: 1fr; }
 }
 @media (max-width: 420px) {
-  .brand span:last-child { display: none; }
+  /* hide the name visually but keep it for screen readers (link needs an accessible name) */
+  .brand span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
