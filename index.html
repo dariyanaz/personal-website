@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="home.title">Dariya Nazarova — Information Systems student at KBTU</title>
+  <meta name="description" data-i18n-attr="content:home.desc" content="Personal website of Dariya Nazarova, 3rd-year Information Systems student at KBTU, volunteer and beadwork lover.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html"><span class="mono" aria-hidden="true">DN</span><span data-i18n="brand">Dariya Nazarova</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="nav.menu">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul>
+        <li><a href="index.html" data-i18n="nav.home" aria-current="page">Home</a></li>
+        <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+        <li><a href="activities.html" data-i18n="nav.activities">Activities</a></li>
+        <li><a href="projects.html" data-i18n="nav.projects">Projects &amp; plans</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="kk" lang="kk" aria-pressed="false">ҚАЗ</button>
+        <button type="button" data-lang="ru" lang="ru" aria-pressed="false">РУС</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="true">ENG</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="hero reveal">
+      <div class="hero-text">
+        <h1 data-i18n="home.hello">Hi, I&#x27;m Dariya</h1>
+        <p data-i18n="home.lead" class="lead">I&#x27;m a 3rd-year Information Systems student at KBTU. I like making things with care — whether it&#x27;s code, a volunteer event or a beaded bracelet.</p>
+        <p class="actions">
+          <a class="btn" href="education.html" data-i18n="home.cta1">My education</a>
+          <a class="btn btn-ghost" href="contact.html" data-i18n="home.cta2">Get in touch</a>
+        </p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="bracelet"></div></div>
+    </section>
+    <section class="reveal" aria-labelledby="facts-h">
+      <h2 id="facts-h" data-i18n="home.facts">In short</h2>
+      <div class="cards">
+        <article class="card"><h3 data-i18n="fact1.t">Study</h3><p data-i18n="fact1.d">Information Systems, School of Information Technology and Engineering, KBTU (since 2024).</p></article>
+        <article class="card"><h3 data-i18n="fact2.t">Community</h3><p data-i18n="fact2.d">Team leader at the Almaty Marathon volunteers, member of the SITE Senate.</p></article>
+        <article class="card"><h3 data-i18n="fact3.t">Craft</h3><p data-i18n="fact3.d">Beadwork and handicraft — my favourite way to rest after coding.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="beads" aria-hidden="true"></div>
+    <div class="wrap footer-row">
+      <p data-i18n="footer.text">© 2026 Dariya Nazarova. Built with an AI coding assistant and reviewed by me.</p>
+      <a href="contact.html#privacy" data-i18n="footer.privacy">Privacy statement</a>
+    </div>
+  </footer>
+</body>
+</html>
