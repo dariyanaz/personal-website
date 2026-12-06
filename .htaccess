@@ -1,6 +1,7 @@
-# Force HTTPS
+# Force HTTPS (X-Forwarded-Proto check avoids redirect loops behind the host's proxy)
 RewriteEngine On
 RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 AddDefaultCharset UTF-8
