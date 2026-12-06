@@ -4,6 +4,16 @@ RewriteCond %{HTTPS} off
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+# UTF-8 for pages, scripts and styles
 AddDefaultCharset UTF-8
+AddCharset UTF-8 .js .css .svg
+
+# Basic security headers (applied only if the host has mod_headers)
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
 ErrorDocument 404 /404.html
 Options -Indexes
